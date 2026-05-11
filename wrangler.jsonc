@@ -1,0 +1,16 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "oauth",
+	"pages_build_output_dir": ".svelte-kit/cloudflare",
+	"compatibility_date": "2026-05-12",
+	"compatibility_flags": ["nodejs_als", "nodejs_compat"],
+	"d1_databases": [
+		{
+			"binding": "DB",
+			// Fill these values from your Cloudflare D1 database settings.
+			"database_name": "<your-d1-database-name>",
+			"database_id": "<your-d1-database-id>",
+			"preview_database_id": "<your-d1-preview-database-id>"
+		}
+	]
+}
